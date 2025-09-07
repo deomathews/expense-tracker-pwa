@@ -1,0 +1,5 @@
+{
+  "name": "Expense Tracker PWA",
+  "description": "A simple, mobile-friendly expense tracker application that saves data locally on your device. Easily add, view, and delete expenses, and see your total spending at a glance.",
+  "requestFramePermissions": []
+}
